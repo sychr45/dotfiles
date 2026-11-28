@@ -96,16 +96,17 @@ chmod +x install.sh
 
 After the installation finishes log out and back in (or restart). 
 
-> IMPORTANT!
+> **IMPORTANT!**
 > **Do not move or delete the dotfiles repository after installation.**
 >
 > This setup uses **symbolic links (symlinks)** that point to files inside the cloned repository. If you move or delete the repository, those symlinks will break.
 
-> Note
+> **Note**
+> 
 > Screenshot mode is toggled off with esc
 >
 > Super + Grave means Super + ` <- the button to the left of 1 and above tab but below esc
 
-> Needs work
+> **Needs work**
 >
 > Gpu_usage needs work for non NV vendors
