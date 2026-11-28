@@ -27,7 +27,7 @@ As reference for this, I tried it on a Lenovo X240 with 8GB of DDR3L, and althou
 - **App Launcher** — **Rofi** App search, clipboard history, and opacity controls.
 - **Zsh + Starship** — Enhanced shell with autosuggestions and command history.
 - **Power Menu** — Shutdown, reboot, logout.
-- **Focusrite device support** — Built in support for focusrite scarlett devices in packages
+- **Focusrite device support** — Built in support for focusrite scarlett devices in packages (should work with 4th gen too)
 - **Protonplus & Steam ** - Comes preinstalled
 
 > If you don't require the focusrite package, then just run sudo pacman -R alsa-scarlett-gui-git
