@@ -28,12 +28,12 @@ As reference for this, I tried it on a Lenovo X240 with 8GB of DDR3L, and althou
 - **Zsh + Starship** — Enhanced shell with autosuggestions and command history.
 - **Power Menu** — Shutdown, reboot, logout.
 - **Focusrite device support** — Built in support for focusrite scarlett devices in packages (should work with 4th gen too)
-- **Protonplus & Steam ** - Comes preinstalled
+- **Typical gaming apps** - Protonplus & Steam comes preinstalled (unrelated: gimp also is preinstalled)
 
 
 > If you don't require the focusrite or protonplus or steam package, then just run sudo pacman -R alsa-scarlett-gui-git steam protonplus
 >
-> All programs: [packages.txt](packages.txt)
+> All programs installed: [packages.txt](packages.txt)
 
 ## Keybinds
 
@@ -57,6 +57,8 @@ Hover over elements to see actions.
 | `Super + L`             | Lock screen               |
 | `Super + M`             | Minimise a window         |
 | `Super + Shift + S`     | Steam                     |
+| `Ctrl + Space`          | Switch keyboard layout    |
+| `Super + Shift + B`     | Enter bluetooth interface |
 
 > [!note]
 >
