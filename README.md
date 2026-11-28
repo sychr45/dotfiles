@@ -2,7 +2,7 @@
 
 <p align="center">
 
-**v0.3α working-ish**
+**v0.3α working-ish, gpu_usage needs work for non NV vendors**
 
 ### Requirements
 
