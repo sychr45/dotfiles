@@ -30,7 +30,8 @@ As reference for this, I tried it on a Lenovo X240 with 8GB of DDR3L, and althou
 - **Focusrite device support** — Built in support for focusrite scarlett devices in packages (should work with 4th gen too)
 - **Protonplus & Steam ** - Comes preinstalled
 
-> If you don't require the focusrite package, then just run sudo pacman -R alsa-scarlett-gui-git
+
+> If you don't require the focusrite or protonplus or steam package, then just run sudo pacman -R alsa-scarlett-gui-git steam protonplus
 >
 > All programs: [packages.txt](packages.txt)
 
