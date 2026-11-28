@@ -61,7 +61,7 @@ Hover over elements to see actions.
 | `Super + Shift + B`     | Enter bluetooth interface |
 | `Super + Shift + S`     | Steam                     |
 
-> [!note]
+> Note:
 >
 > I would recommend switching from minimising windows to just moving them to a different workspace
 >
@@ -96,12 +96,12 @@ chmod +x install.sh
 
 After the installation finishes log out and back in (or restart). 
 
-> [!important]
+> IMPORTANT!
 > **Do not move or delete the dotfiles repository after installation.**
 >
 > This setup uses **symbolic links (symlinks)** that point to files inside the cloned repository. If you move or delete the repository, those symlinks will break.
 
-> [!note]
+> Note
 > Screenshot mode is toggled off with esc
 >
 > Super + Grave means Super + ` <- the button to the left of 1 and above tab but below esc
