@@ -7,7 +7,7 @@
 ### Requirements
 
 - **Arch-based distro:** Arch, CachyOS, EndeavourOS, Manjaro, etc.
-- **A mostly clean install.** Replaced configs are backed up automatically.
+- **A mostly clean install.** Replaced configs are backed up automatically. 
 
 ### Hardware
 
@@ -28,6 +28,7 @@ As reference for this, I tried it on a Lenovo X240 with 8GB of DDR3L, and althou
 - **Zsh + Starship** — Enhanced shell with autosuggestions and command history.
 - **Power Menu** — Shutdown, reboot, logout.
 - **Focusrite device support** — Built in support for focusrite scarlett devices in packages
+- **Protonplus & Steam ** - Comes preinstalled
 
 > If you don't require the focusrite package, then just run sudo pacman -R alsa-scarlett-gui-git
 >
@@ -63,15 +64,13 @@ Hover over elements to see actions.
 > To close components use Esc key or use the same keybind. 
 >
 > All keybinds: [.config/hypr/keybinds.lua](.config/hypr/keybinds.lua)
->
-> Super + Shift + S needs to be uncommented to work and needs steam installed obvs
 
 ---
 ## Installation 
 
 **READ ALL**
 
-Works for Arch, CachyOS, EndeavourOS, Manjaro, etc. (testing for Nyarch soon)
+Works for Arch, CachyOS, EndeavourOS, Manjaro (doesn't work for Nyarch ): )
 
 This is mainly intended for a clean installation (existing configuration files that are being replaced will be backed up automatically).
 
