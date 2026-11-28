@@ -22,12 +22,19 @@ As reference for this, I tried it on a Lenovo X240 with 8GB of DDR3L, and althou
 ## Features
 
 **Quickshell** — Fast, lightweight, customizable desktop components.
+
 **Waybar** - Minimal-distraction, customisable-by-terminal, interface for hardware monitoring or app shortcuts.
+
 **Wallpaper picker** — Customizable | Wallpaper-based color generation, and live wallpapers.
+
 **App Launcher** — **Rofi** App search, clipboard history, and opacity controls.
+
 **Zsh + Starship** — Enhanced shell with autosuggestions and command history.
+
 **Power Menu** — Shutdown, reboot, logout.
+
 **Focusrite device support** — Built in support for focusrite scarlett devices in packages (should work with 4th gen too)
+
 **Typical gaming apps** - Protonplus & Steam comes preinstalled (unrelated: gimp also is preinstalled)
 
 > [!note]
