@@ -21,16 +21,16 @@ As reference for this, I tried it on a Lenovo X240 with 8GB of DDR3L, and althou
 
 ## Features
 
-- **Quickshell** — Fast, lightweight, customizable desktop components.
-- **Waybar** - Minimal-distraction, customisable-by-terminal, interface for hardware monitoring or app shortcuts.
-- **Wallpaper picker** — Customizable | Wallpaper-based color generation, and live wallpapers.
-- **App Launcher** — **Rofi** App search, clipboard history, and opacity controls.
-- **Zsh + Starship** — Enhanced shell with autosuggestions and command history.
-- **Power Menu** — Shutdown, reboot, logout.
-- **Focusrite device support** — Built in support for focusrite scarlett devices in packages (should work with 4th gen too)
-- **Typical gaming apps** - Protonplus & Steam comes preinstalled (unrelated: gimp also is preinstalled)
+**Quickshell** — Fast, lightweight, customizable desktop components.
+**Waybar** - Minimal-distraction, customisable-by-terminal, interface for hardware monitoring or app shortcuts.
+**Wallpaper picker** — Customizable | Wallpaper-based color generation, and live wallpapers.
+**App Launcher** — **Rofi** App search, clipboard history, and opacity controls.
+**Zsh + Starship** — Enhanced shell with autosuggestions and command history.
+**Power Menu** — Shutdown, reboot, logout.
+**Focusrite device support** — Built in support for focusrite scarlett devices in packages (should work with 4th gen too)
+**Typical gaming apps** - Protonplus & Steam comes preinstalled (unrelated: gimp also is preinstalled)
 
-
+> [!note]
 > If you don't require the focusrite or protonplus or steam package, then just run sudo pacman -R alsa-scarlett-gui-git steam protonplus
 >
 > All programs installed: [packages.txt](packages.txt)
@@ -59,8 +59,11 @@ Hover over elements to see actions.
 | `Super + Shift + S`     | Steam                     |
 | `Ctrl + Space`          | Switch keyboard layout    |
 | `Super + Shift + B`     | Enter bluetooth interface |
+| `Super + Shift + S`     | Steam                     |
 
 > [!note]
+>
+> I would recommend switching from minimising windows to just moving them to a different workspace
 >
 > Move and resize windows with Super + left/right mouse drag.
 >
