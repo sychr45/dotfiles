@@ -97,6 +97,7 @@ chmod +x install.sh
 After the installation finishes log out and back in (or restart). 
 
 > **IMPORTANT!**
+> 
 > **Do not move or delete the dotfiles repository after installation.**
 >
 > This setup uses **symbolic links (symlinks)** that point to files inside the cloned repository. If you move or delete the repository, those symlinks will break.
