@@ -2,7 +2,7 @@
 
 <p align="center">
 
-**v0.3α working-ish, gpu_usage needs work for non NV vendors**
+**v0.3α working-ish**
 
 ### Requirements
 
@@ -105,3 +105,7 @@ After the installation finishes log out and back in (or restart).
 > Screenshot mode is toggled off with esc
 >
 > Super + Grave means Super + ` <- the button to the left of 1 and above tab but below esc
+
+> Needs work
+>
+> Gpu_usage needs work for non NV vendors
