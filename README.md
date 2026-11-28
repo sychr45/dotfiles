@@ -2,7 +2,7 @@
 
 <p align="center">
 
-**v0.2α working**
+**v0.3α working-ish**
 
 ### Requirements
 
