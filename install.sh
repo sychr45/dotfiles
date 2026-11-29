@@ -313,7 +313,7 @@ success "Permissions configured."
 # Config Update (Set to current user)
 # --------------------------------------------------
 
-info "Hiding charlie kirk's secret gay relationship..."
+info "Hiding charlie kirk's secret stash of 10/10 big-thigh femboys in /dev/null..."
 sed -i 's/rp34/$USER/g' $HOME/.config/wlogout/style.css
 
 # --------------------------------------------------
