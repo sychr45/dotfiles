@@ -66,7 +66,6 @@ Hover over elements to see actions.
 | `Super + Shift + S`     | Steam                     |
 | `Ctrl + Space`          | Switch keyboard layout    |
 | `Super + Shift + B`     | Enter bluetooth interface |
-| `Super + Shift + S`     | Steam                     |
 
 > Note:
 >
