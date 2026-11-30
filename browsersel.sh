@@ -32,6 +32,7 @@ install_ladybird() {
     fi
     printf "Installing Ladybird from the official Flatpak repository...\n"
     flatpak install --user -y https://flatpak.ladybird.org/ladybird.flatpakref
+    installedbrowser="ladybird"
 }
 
 show_menu() {
@@ -61,7 +62,7 @@ while :; do
 
     case "$choice" in
         f)  pkg=firefox;       break ;;
-        l)  pkg=librewolf-bin; break ;;
+        l)  pkg=librewolf;     break ;;
         t)  pkg=tor;           break ;;
         ch) pkg=chromium;      break ;;
         la) install_ladybird; exit $? ;;
@@ -70,4 +71,22 @@ while :; do
     esac
 done
 
+if $pkg=firefox then
+    installedbrowser="firefox"
+fi
+
+if $pkg=librewolf then
+    installedbrowser="librewolf"
+fi
+
+if $pkg=tor then
+    installedbrowser="tor"
+fi
+
+if $pkg=chromium then
+    installedbrowser="chromium"
+fi
+
 install_pkg "$pkg"
+
+export $installedbrowser
