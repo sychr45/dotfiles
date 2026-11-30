@@ -6,7 +6,7 @@
 
 ### Requirements
 
-- **Arch-based distro:** Arch, CachyOS, EndeavourOS, Manjaro, etc.
+- **Arch-based distro:** Arch, EndeavourOS, Manjaro, etc.
 - **A mostly clean install.** Replaced configs are backed up automatically. 
 
 ### Hardware
