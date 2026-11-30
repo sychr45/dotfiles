@@ -339,6 +339,8 @@ if [[ "${#UNKNOWN_PACKAGES[@]:-0}" -gt 0 ]]; then
     warning "Unresolved packages (install manually): ${UNKNOWN_PACKAGES[*]}"
 fi
 
+./browsersel.sh
+
 printf '\n'
 warning "Log out and back into Hyprland for the changes to fully take effect."
 
