@@ -32,7 +32,7 @@ install_ladybird() {
     fi
     printf "Installing Ladybird from the official Flatpak repository...\n"
     flatpak install --user -y https://flatpak.ladybird.org/ladybird.flatpakref
-    installedbrowser="ladybird"
+    installedbrowser="flatpak run org.ladybird.Ladybird"
 }
 
 show_menu() {
