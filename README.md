@@ -37,7 +37,8 @@ As reference for this, I tried it on a Lenovo X240 with 8GB of DDR3L, and althou
 
 **Typical gaming apps** - Protonplus & Steam comes preinstalled (unrelated: gimp also is preinstalled)
 
-> [!note]
+> **Note**
+> 
 > If you don't require the focusrite or protonplus or steam package, then just run sudo pacman -R alsa-scarlett-gui-git steam protonplus
 >
 > All programs installed: [packages.txt](packages.txt)
