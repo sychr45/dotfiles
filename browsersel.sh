@@ -87,6 +87,6 @@ if $pkg=chromium then
     installedbrowser="chromium"
 fi
 
-install_pkg "$pkg"
+printf 'browser = "%s"\n' "$installedbrowser" > "$HOME/.config/hypr/browser.lua"
 
-export $installedbrowser
+install_pkg "$pkg"
