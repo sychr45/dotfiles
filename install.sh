@@ -339,6 +339,30 @@ if [[ "${#UNKNOWN_PACKAGES[@]:-0}" -gt 0 ]]; then
     warning "Unresolved packages (install manually): ${UNKNOWN_PACKAGES[*]}"
 fi
 
+# --------------------------------------------------
+# Browser preinstallation (optional obvs)
+# --------------------------------------------------
+
+BROWSERSEL="$REPO_DIR/browsersel.sh"
+
+if [[ -f "$BROWSERSEL" ]]; then
+    info "Launching browser selection..."
+
+    if [[ ! -x "$BROWSERSEL" ]]; then
+        chmod +x "$BROWSERSEL"
+    fi
+
+    if "$BROWSERSEL"; then
+        success "Browser installed and registered in hyprland.lua"
+    else
+        warning "Browser selection did not complete successfully."
+        warning "Restore browsersel.sh from the repo and rerun to retry, or just install manually, you were the one who decided ArchLinux"
+    fi
+else
+    info "browsersel.sh not found: skipping browser selection..."
+    info "(Expected on re-runs: browsersel.sh self-deletes after success.)"
+fi
+
 printf '\n'
 warning "Log out and back into Hyprland for the changes to fully take effect."
 
