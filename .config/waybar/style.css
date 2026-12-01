@@ -39,7 +39,7 @@ window#waybar {
 #temperature,
 #custom-gpuwatt,
 #clock,
-#custom-gimp
+#custom-browser,
 #pulseaudio,
 #custom-whenminimised,
 #network,
@@ -92,7 +92,7 @@ tooltip label {
 #temperature:hover,
 #custom-gpuwatt:hover,
 #clock:hover,
-#custom-gimp:hover,
+#custom-browser:hover,
 #pulseaudio:hover,
 #battery:hover,
 #custom-power:hover {
