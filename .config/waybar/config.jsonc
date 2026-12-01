@@ -103,7 +103,7 @@
     "custom/browser": {
 	"format": "",
 	"tooltip": false,
-	"on-click": "__BROWSER__"
+	"on-click": "browser"
    },
 
     "custom/whenminimised": {
