@@ -5,7 +5,7 @@
     "spacing": 0,
 
     "modules-left": ["cpu", "custom/gpu", "memory", "temperature", "custom/gpuwatt"],
-    "modules-center": ["clock", "custom/gimp"],
+    "modules-center": ["clock", "custom/browser"],
     "modules-right": ["custom/whenminimised", "pulseaudio", "network", "battery", "custom/power"],
 
     "cpu": {
@@ -100,10 +100,10 @@
 	"tooltip": false
     },
 
-    "custom/gimp": {
+    "custom/browser": {
 	"format": "",
 	"tooltip": false,
-	"on-click": "gimp"
+	"on-click": "browser"
    },
 
     "custom/whenminimised": {
