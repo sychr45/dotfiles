@@ -2,7 +2,7 @@
 
 <p align="center">
 
-**v0.31δ unsure status**
+**v0.31δ do NOT use/in dev**
 
 ### Requirements
 
