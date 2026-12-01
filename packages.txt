@@ -54,6 +54,7 @@ thunar
 xed
 protonplus
 steam
+gimp
 
 # --------------------------------------------------
 # File manager / thumbnails / icons / GTK
