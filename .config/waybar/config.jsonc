@@ -101,9 +101,9 @@
     },
 
     "custom/browser": {
-	"format": "",
+	"format": "",
 	"tooltip": false,
-	"on-click": "browser"
+	"on-click": "__BROWSER__"
    },
 
     "custom/whenminimised": {
