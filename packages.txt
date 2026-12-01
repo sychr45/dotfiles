@@ -52,6 +52,9 @@ alsa-scarlett-gui-git
 kitty
 thunar
 xed
+protonplus
+steam
+gimp
 
 # --------------------------------------------------
 # File manager / thumbnails / icons / GTK
